@@ -35,7 +35,7 @@ xxxxxxx
 
 # Flow
 
-[architecture diagram](https://github.com/IBM/SecuringArt-using-Blockchain-DigitalCertificates/tree/master/readme-images/architecture-diagram.png)
+[architecture diagram](https://github.com/IBM/SecuringArt-using-Blockchain-DigitalCertificates/tree/master/readme-images/auction-diagram.png)
 
 1. Teardown any existing networks, remove any existing containers or images lying around
 2. Launch the Hyperledger Fabric network
