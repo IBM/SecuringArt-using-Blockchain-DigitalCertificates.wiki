@@ -59,7 +59,6 @@ xxxxxxx
 * [Node.js](https://docs.docker.com/compose/): v8.9.0 or higher
 
 # Blog
-https://belltane.wordpress.com/2017/03/27/storing-images-in-hyperledger-fabric-blockchain/
 
 ## Blog Title
 Storing Images in Hyperledger Fabric (Blockchain)
