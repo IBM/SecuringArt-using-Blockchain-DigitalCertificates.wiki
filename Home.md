@@ -59,17 +59,18 @@ xxxxxxx
 * [Node.js](https://docs.docker.com/compose/): v8.9.0 or higher
 
 # Blog
-XXXXX
+https://belltane.wordpress.com/2017/03/27/storing-images-in-hyperledger-fabric-blockchain/
 
 ## Blog Title
-xxxxxx
+Storing Images in Hyperledger Fabric (Blockchain)
 
 ## Blog Author
-Laura Bennett
+James Worthington
+https://www.linkedin.com/in/james-worthington-0730337/
 
 ## Blog Content
 
-xxxxxx
+https://belltane.wordpress.com/2017/03/27/storing-images-in-hyperledger-fabric-blockchain/
 
 # Links
 * [IBM Blockchain - Marbles demo](https://github.com/IBM-Blockchain/marbles)
