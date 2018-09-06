@@ -31,7 +31,24 @@ https://goo.gl/jH1uCQ
 
 # Overview
 
-xxxxxxx
+This code pattern is a sample auction Node.js based application that demonstrates storing and retrieving a base64 encoded and encrypted images on and from a Hyperledger Blockchain ledger. This application launches Hyperledger Fabric network and then starts the application as a REST API server built on top of NodeSDK APIs. The main goal of this application is to demonstrate leveraging encoding and encryption on a blockchain.   The use case to demonstrate this entails storing images of artwork on a blockchain for an art auction.  This model can be applied to other types of assets such as forms and videos. There are several approaches to storing the images:
+
+1.	using IPFS (use paid version) or STORJ 
+2.	creating a Hash of image and storing the file on s3 (use this if your use case is validating the non 
+3.	converting the image to a Base64 string and store the string in a composer model
+
+The third option was used in this pattern.  The Base64 command can be done on the command line or as part of a script. The command is available by default in OS X. The syntax is:
+
+$ base64 –i <in-file> -o <outfile> 
+
+One can also `cat` the input from a file.
+
+By default, blockchain supports encryption, security and immutability. These are characteristics that fundamental for the art auction use case. When the developer has completed this code pattern, he or she will understand how to:
+•	Set up a Blockchain network
+•	Generate a base64 encrypted image and store it encrypted on the blockchain ledger
+•	Query the chaincode to retrieve an image and store it in a public folder
+
+We challenge you to try using this with other types of assets!
 
 # Flow
 
