@@ -13,7 +13,7 @@ Emerging Tech (Blockchain + FinTech + IoT)
 
 # Introduction
 
-It was reported in the news recently that a multi-million dollar painting from Andy Warhol was tokenized and sold on Blockchain. This was a first of its kind. So the notion of this pattern becoming a reality is no longer outside of the realm of possibilities. We have finally democratized the Art market!   This approach creates accessibility to non-traditional art collectors and enables art sellers to enter new markets – on a global scale. This app instantiates a local Blockchain network to store artwork images in digital format on the ledger. 
+It was reported in the news recently that a multi-million dollar painting from Andy Warhol was tokenized and sold on Blockchain. This was a first of its kind. So the notion of this pattern becoming a reality is no longer outside the realm of possibilities. We have finally democratized the Art market!   This approach creates accessibility to non-traditional art collectors and enables art sellers to enter new markets – on a global scale. This app instantiates a local Blockchain network to store artwork images in digital format on the ledger. 
 
 # Author
 
